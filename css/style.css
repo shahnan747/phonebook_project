@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+section {
+    background: #ffffff;
+    width: 420px;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #5010d1;
+}
+
+h3 {
+    margin: 18px 0 10px;
+    font-size: 15px;
+    color: #555;
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-container input {
+    flex: 1;
+}
+
+.search-container button {
+    width: 45px;
+    background: #667eea;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5563d6;
+    transform: translateY(-1px);
+}
+
+.view {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 10px;
+    max-height: 250px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+ul::-webkit-scrollbar {
+    width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+li {
+    background: #f8f9fb;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #eef0ff;
+}
+
+li span {
+    font-size: 14px;
+    color: #333;
+}
+
+li div {
+    display: flex;
+    gap: 6px;
+}
+
+li button {
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+li button:first-child {
+    background: #28a745;
+}
+li button:first-child:hover {
+    background: #218838;
+}
+
+li button:last-child {
+    background: #dc3545;
+}
+li button:last-child:hover {
+    background: #c82333;
+}
+
+@media (max-width: 480px) {
+    section {
+        width: 100%;
+        padding: 20px;
+    }
+}
+

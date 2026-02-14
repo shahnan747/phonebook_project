@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section>
+        <div>
+            <h1>My Contacts</h1>
+            <div class="search-container">
+                <input type="text" id="search" placeholder="Search by name or phone">
+                <button type="button" onclick="searchContacts()"><i class="fa fa-search"></i></button>
+            </div>
+
+            <div>
+                <button  onclick="viewContacts()" class="view">View Contacts</button>
+                </div>
+
+            <div>
+                <ul id="list" class="view"> </ul>
+            </div>
+
+            <div>
+                <h3>Add Contact</h3>
+                <input type="text" id="name" placeholder="Enter the name">
+                <input type="text" id="phone" placeholder="Enter the phone number">
+                <button onclick="addContacts()">Add</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
